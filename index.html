@@ -460,6 +460,8 @@ body.real .trio { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .embed { position: relative; aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden; background: #0B1030; margin: 12px 0 16px; }
 .embed::before { content: "영상을 불러오는 중입니다. 표시되지 않으면 아래 버튼으로 채널을 열어 주세요."; position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 20px; color: #9EA2BA; font-size: 13px; }
 .embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.embed.vert { aspect-ratio: 9 / 16; max-width: 340px; margin-left: auto; margin-right: auto; }
+.ytsub { text-align: center; font-size: 13px; color: var(--muted); margin: -6px 0 14px; }
 .igwrap { display: grid; gap: 12px; margin: 12px 0 16px; }
 .igwrap iframe { width: 100%; height: 560px; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
 .chmsg { color: var(--muted); font-size: 14px; margin: 12px 0 16px; line-height: 1.8; }
@@ -543,7 +545,7 @@ a.btn { text-decoration: none; }
   <section class="sec" id="channels" hidden>
     <div class="sec-h"><span class="en">Channels</span><h2>공식 채널에서 바로 보기.</h2><p>유튜브와 인스타그램의 새 소식을 이곳에서 보고, 채널로 바로 이동할 수 있습니다.</p></div>
     <div class="duo" id="chDuo">
-      <div class="card pad" id="ytCard"><h3 class="t">YouTube<small id="ytName"></small></h3><div class="embed" id="ytEmbed"></div><a class="btn" id="ytLink" target="_blank" rel="noopener">유튜브 채널 바로가기</a></div>
+      <div class="card pad" id="ytCard"><h3 class="t">YouTube<small id="ytName"></small></h3><div class="embed" id="ytEmbed"></div><p class="ytsub">최신 쇼츠가 자동으로 맨 앞에 나옵니다</p><a class="btn" id="ytLink" target="_blank" rel="noopener">유튜브 채널 바로가기</a></div>
       <div class="card pad" id="igCard"><h3 class="t">Instagram<small id="igName"></small></h3><div id="igBody"></div><a class="btn" id="igLink" target="_blank" rel="noopener">인스타그램 팔로우하기</a></div>
     </div>
   </section>
@@ -1058,7 +1060,7 @@ function renderSocial(){
   document.getElementById("channels").hidden=!(showY||showI);
   document.getElementById("chDuo").classList.toggle("one",!(showY&&showI));
   var ye=document.getElementById("ytEmbed");
-  if(cid){ ye.hidden=false; ye.innerHTML='<iframe src="https://www.youtube.com/embed/videoseries?list=UU'+cid.slice(2)+'" title="Heritage of Korea 유튜브 영상" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'; } else { ye.hidden=true; ye.innerHTML=""; }
+  if(cid){ ye.hidden=false; ye.classList.add("vert"); ye.innerHTML='<iframe src="https://www.youtube.com/embed/videoseries?list=UUSH'+cid.slice(2)+'" title="Heritage of Korea 최신 유튜브 쇼츠" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'; } else { ye.hidden=true; ye.innerHTML=""; }
   var yl=document.getElementById("ytLink"); yl.hidden=!ylink; if(ylink) yl.href=ylink;
   document.getElementById("ytName").textContent=yh?"@"+yh:"";
   var ib=document.getElementById("igBody");
