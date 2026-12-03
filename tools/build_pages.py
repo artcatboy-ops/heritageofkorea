@@ -22,9 +22,10 @@ def iso_date(t):
 def page(s):
     url = f"{SITE}/articles/{s['id']}.html"
     img = s.get("image")
-    img_abs = f"{SITE}/{img}" if img else ""
+    img_abs = (img if img.startswith("http") else f"{SITE}/{img}") if img else ""
+    img_src = (img if img.startswith("http") else f"../{img}") if img else ""
     paras = "".join(f"<p>{esc(p)}</p>" for p in s.get("body", []))
-    fig = (f'<figure><img src="../{esc(img)}" alt="{esc(s["title"])}"><figcaption>사진 · {esc(s.get("credit", NAME))}</figcaption></figure>'
+    fig = (f'<figure><img src="{esc(img_src)}" alt="{esc(s["title"])}"><figcaption>사진 · {esc(s.get("credit", NAME))}</figcaption></figure>'
            if img else "")
     d = iso_date(s.get("time"))
     return f"""<!doctype html>
