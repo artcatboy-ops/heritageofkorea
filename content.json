@@ -8,6 +8,25 @@
   },
   "stories": [
     {
+      "id": 40,
+      "cat": "국가유산",
+      "title": "경복궁 앞마당 '무슬림 집단 기도' 사진은 AI 조작…국가유산청 \"그런 행사 열린 적 없다\"",
+      "dek": "경복궁에서 무슬림 수십 명이 집단 기도를 했다며 퍼진 사진이 AI로 만든 가짜로 확인됐다. 국가유산청은 그런 행사가 열린 적이 없고 궁 안 조직적 종교 활동은 금지돼 있다고 밝혔다.",
+      "by": "Heritage of Korea",
+      "time": "2026.12.27",
+      "body": [
+        "서울 경복궁 흥례문 앞마당에서 무슬림 수십 명이 집단 기도를 했다며 소셜미디어에 퍼진 사진이 인공지능(AI)으로 만든 가짜로 확인됐다. 프랑스 AFP통신은 17일(현지시간) 팩트체크 기사에서 현장 대조와 워터마크 분석을 근거로 이 이미지를 조작물이라고 결론 내렸다.",
+        "사진은 이달 3일 스레드에 오늘 경복궁 상황이라는 설명과 함께 올라온 뒤 유튜브·인스타그램·엑스(X)로 번졌다. 무슬림이 문화유산을 존중하지 않는다거나 한국을 점령하려 한다는 댓글, 추방을 요구하는 글까지 달렸다.",
+        "AFP는 16일 경복궁을 찾아 사진과 현장을 비교했다. 사진 속 흥례문 뒤 나무는 푸르렀지만 실제로는 잎이 거의 떨어져 있었고, 북악산 위 건물과 흥례문 오른쪽 입장로도 실제와 달랐다. 배경 인물 일부는 머리가 절반만 있거나 팔이 비정상적으로 길었다. 메카가 있는 서쪽이 아니라 동쪽을 향해 기도하는 모습도 어긋났다. 구글의 AI 워터마크 신스ID(SynthID)도 검출됐다.",
+        "국가유산청은 AFP에 그런 기도 행사는 열린 적이 없고 경복궁 안에서는 조직적인 종교 활동이 금지돼 있다고 밝혔다. AFP는 확산 배경으로 국내 반이슬람 정서를 짚었다.",
+        "【해설】 가짜를 가려낸 단서는 계절의 나무, 북악산 능선, 입장 동선 같은 현장의 모습이었다. 유산의 실제 생김새를 정확히 아는 일이 허위 정보를 막는 방어선이라는 뜻이다. 궁궐 관련 허위 이미지에 관리 기관이 공식 확인을 더 빨리 내놓는 체계도 필요해 보인다. (이 문단은 Heritage of Korea의 의견입니다.)",
+        "출처: AFP 팩트체크(2026.12.17, aicommission.org 전재본), 뉴스1(2026.12.17), 이데일리(2026.12.18), 파이낸셜뉴스(2026.12.18), 허프포스트코리아(2026.12.18)"
+      ],
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Heungnyemun_Gate_(%ED%9D%A5%EB%A1%80%EB%AC%B8)_of_%EA%B2%BD%EB%B3%B5%EA%B6%81(Gyeongbokgung_Palace).jpg?width=1280",
+      "credit": "Noh Mun Duek / Wikimedia Commons (CC BY-SA 4.0) — 경복궁 흥례문",
+      "lead": true
+    },
+    {
       "id": 39,
       "cat": "국가유산",
       "title": "1894년 궁궐에 세운 크리스마스 트리…왕비는 타던 가마를 성탄 선물로 보냈다",
@@ -23,8 +42,7 @@
         "출처: 세계일보(2026.12.24), Lillias H. Underwood 『Fifteen Years Among the Top-Knots』(1904, Project Gutenberg 공개본), 대한민국 정책브리핑, 서울시 내 손안에 서울"
       ],
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyangwonjeong_(%ED%96%A5%EC%9B%90%EC%A0%95)_in_winter.jpg?width=1280",
-      "credit": "Noh Mun Duek / Wikimedia Commons (CC BY-SA 4.0) — 겨울의 경복궁 향원정",
-      "lead": true
+      "credit": "Noh Mun Duek / Wikimedia Commons (CC BY-SA 4.0) — 겨울의 경복궁 향원정"
     },
     {
       "id": 38,
